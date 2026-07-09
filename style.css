@@ -1,0 +1,96 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+#summer{
+    display:flex;
+    background-image:url(images.jpg);
+}
+#winter{
+    display:flex;
+    background-image:url(photo-1483664852095-d6cc6870702d.jpg);
+}
+#autumn{
+    display:flex;
+    background-image:url(157490-2560x1440-desktop-hd-autumn-wallpaper-image.jpg);
+}
+#spring{
+    display:flex;
+    background-image:url(zYUOgI.jpg);
+}
+.card{
+    width:350px;
+    height:600px;
+    background:white;
+    border:1px solid #dcdcdc;
+    border-radius:18px;
+    padding:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,1);
+}
+.card-content{
+    width:100%;
+    padding:10px;
+}
+
+.card-content img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+}
+.tags span{
+    color:black;
+    background:azure;
+    border:1px solid black;
+    border-radius:15px;
+    padding:5px 10px;
+    margin-right:8px;
+}
+.content h1{
+    color:black;
+    font-size:32px;
+}
+
+.content p{
+    color:black;
+    margin-top:10px;
+    font-size: larger;
+}
+button{
+    width:50%;
+    height:40px;
+    border:none;
+    border-radius:50px;
+    background:rgb(92, 92, 95);
+    color:white;
+    cursor:pointer;
+    margin-left:80px;
+}
+@media(max-width:768px){
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+}
+#summer,
+#winter,
+#autumn,
+#spring{
+    display:none;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
